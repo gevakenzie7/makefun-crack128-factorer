@@ -413,6 +413,7 @@ def solve(data):
     if not nums:
         return ""
     count = nums[0]
+    assert 1 <= count <= 128  # brief guarantee; guard only, logic unchanged
     cache = {}
     lines = []
     for x in nums[1:1 + count]:
